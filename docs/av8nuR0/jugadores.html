@@ -15,15 +15,15 @@
       } catch (e) {}
     })();
   </script>
-  <link rel="icon" type="image/png" href="icono.png?v=202612201830">
-  <link rel="stylesheet" href="estilo.css?v=202612201830">
+  <link rel="icon" type="image/png" href="icono.png?v=202612201837">
+  <link rel="stylesheet" href="estilo.css?v=202612201837">
 <meta http-equiv="refresh" content="60"></head>
-<body class="pub"><div class="flash ok" style="margin:8px 22px 0">Copia pública · actualizada el 20/12/2026 18:30. Se refresca sola cada minuto; los filtros por categoría solo funcionan en la versión en vivo.</div>
+<body class="pub"><div class="flash ok" style="margin:8px 22px 0">Copia pública · actualizada el 20/12/2026 18:37. Se refresca sola cada minuto; los filtros por categoría solo funcionan en la versión en vivo.</div>
 
 
 
 <header class="top">
-  <a class="brand" href="index.html"><img class="brand-logo" src="icono.png?v=202612201830" alt=""><span>ÉbanoTournament</span></a>
+  <a class="brand" href="index.html"><img class="brand-logo" src="icono.png?v=202612201837" alt=""><span>ÉbanoTournament</span></a>
   <nav class="topnav">
 <a href="index.html">← Blitz Reyes Magos Ébano 2027 </a>
 <a href="clasificacion.html">Clasificación</a>
@@ -69,385 +69,448 @@
     </div>
     <span id="q-jug-cont" class="small muted"></span>
   </div>
+  <details class="card tight" style="margin-bottom:8px">
+    <summary><b>⚙ Columnas</b> <span class="muted small">— elige qué columnas ver; pulsa en una cabecera para ordenar</span></summary>
+    <div class="row" style="gap:6px 16px;margin-top:8px">
+      
+      
+      <label class="check"><input type="checkbox" data-col-toggle="jugador" data-tabla="pubjug" checked> <span>Jugador</span></label>
+      
+      <label class="check"><input type="checkbox" data-col-toggle="elo" data-tabla="pubjug" checked> <span>Elo</span></label>
+      
+      <label class="check"><input type="checkbox" data-col-toggle="year" data-tabla="pubjug" checked> <span>Año</span></label>
+      
+      <label class="check"><input type="checkbox" data-col-toggle="club" data-tabla="pubjug" checked> <span>Club</span></label>
+      
+      <label class="check"><input type="checkbox" data-col-toggle="cat" data-tabla="pubjug" checked> <span>Categoría</span></label>
+      
+      <label class="check"><input type="checkbox" data-col-toggle="tpn" data-tabla="pubjug" > <span>Nº (dorsal)</span></label>
+      
+      <label class="check"><input type="checkbox" data-col-toggle="fed" data-tabla="pubjug" > <span>Federación</span></label>
+      
+    </div>
+  </details>
   <div class="table-wrap">
-    <table id="tabla-jugadores">
+    <table id="tabla-jugadores" data-configurable="pubjug">
       <thead>
-        <tr><th class="num">Nº</th><th>Jugador</th><th class="num">Elo</th><th class="num" title="Año de nacimiento">Año</th><th>Club</th><th>Categoría</th></tr>
+        <tr>
+          <th class="num" data-col="tpn" data-sort-click="tpn" style="display:none">Nº</th>
+          <th data-col="jugador" data-sort-click="jugador">Jugador</th>
+          <th class="num" data-col="elo" data-sort-click="elo">Elo</th>
+          <th class="num" data-col="year" data-sort-click="year" title="Año de nacimiento">Año</th>
+          <th data-col="club" data-sort-click="club">Club</th>
+          <th data-col="cat" data-sort-click="cat">Categoría</th>
+          <th data-col="fed" data-sort-click="fed" style="display:none">Federación</th>
+        </tr>
       </thead>
       <tbody>
       
         <tr data-buscar="Pereda De Pablo, Ernesto  2274540 ESP 1973" >
-          <td class="num">1</td>
-          <td>
+          <td class="num" data-col="tpn" data-sort="1" style="display:none">1</td>
+          <td data-col="jugador" data-sort="Pereda De Pablo, Ernesto">
             <span title="ESP">🇪🇸</span> <a href="jugador-5.html"><b>Pereda De Pablo, Ernesto</b></a>
           </td>
-          <td class="num">2066</td>
-          <td class="num">1973</td>
-          <td>—</td>
-          <td class="small">Absoluto · Veterano +50</td>
+          <td class="num" data-col="elo" data-sort="2066">2066</td>
+          <td class="num" data-col="year" data-sort="1973">1973</td>
+          <td data-col="club" data-sort="">—</td>
+          <td class="small" data-col="cat" data-sort="Veterano +50">Veterano +50</td>
+          <td data-col="fed" data-sort="ESP" style="display:none"><span title="ESP">🇪🇸</span> ESP</td>
         </tr>
       
         <tr data-buscar="Paz Mendez, German Christopher  32010958 ESP 1988" >
-          <td class="num">2</td>
-          <td>
+          <td class="num" data-col="tpn" data-sort="2" style="display:none">2</td>
+          <td data-col="jugador" data-sort="Paz Mendez, German Christopher">
             <span title="ESP">🇪🇸</span> <a href="jugador-6.html"><b>Paz Mendez, German Christopher</b></a>
           </td>
-          <td class="num">2046</td>
-          <td class="num">1988</td>
-          <td>—</td>
-          <td class="small">Absoluto</td>
+          <td class="num" data-col="elo" data-sort="2046">2046</td>
+          <td class="num" data-col="year" data-sort="1988">1988</td>
+          <td data-col="club" data-sort="">—</td>
+          <td class="small" data-col="cat" data-sort="">—</td>
+          <td data-col="fed" data-sort="ESP" style="display:none"><span title="ESP">🇪🇸</span> ESP</td>
         </tr>
       
         <tr data-buscar="Mesa Rodriguez, Antonio  54764939 ESP 2012" >
-          <td class="num">3</td>
-          <td>
+          <td class="num" data-col="tpn" data-sort="3" style="display:none">3</td>
+          <td data-col="jugador" data-sort="Mesa Rodriguez, Antonio">
             <span title="ESP">🇪🇸</span> <a href="jugador-7.html"><b>Mesa Rodriguez, Antonio</b></a>
           </td>
-          <td class="num">1963</td>
-          <td class="num">2012</td>
-          <td>—</td>
-          <td class="small">Sub-16</td>
+          <td class="num" data-col="elo" data-sort="1963">1963</td>
+          <td class="num" data-col="year" data-sort="2012">2012</td>
+          <td data-col="club" data-sort="">—</td>
+          <td class="small" data-col="cat" data-sort="Sub-16">Sub-16</td>
+          <td data-col="fed" data-sort="ESP" style="display:none"><span title="ESP">🇪🇸</span> ESP</td>
         </tr>
       
         <tr data-buscar="Perdomo Garcia, Daykel  553077989 ESP 1983" >
-          <td class="num">4</td>
-          <td>
+          <td class="num" data-col="tpn" data-sort="4" style="display:none">4</td>
+          <td data-col="jugador" data-sort="Perdomo Garcia, Daykel">
             <span title="ESP">🇪🇸</span> <a href="jugador-8.html"><b>Perdomo Garcia, Daykel</b></a>
           </td>
-          <td class="num">1918</td>
-          <td class="num">1983</td>
-          <td>—</td>
-          <td class="small">Absoluto</td>
+          <td class="num" data-col="elo" data-sort="1918">1918</td>
+          <td class="num" data-col="year" data-sort="1983">1983</td>
+          <td data-col="club" data-sort="">—</td>
+          <td class="small" data-col="cat" data-sort="">—</td>
+          <td data-col="fed" data-sort="ESP" style="display:none"><span title="ESP">🇪🇸</span> ESP</td>
         </tr>
       
         <tr data-buscar="Skutta, Bernd, Dr.  4666950 GER 1959" >
-          <td class="num">5</td>
-          <td>
+          <td class="num" data-col="tpn" data-sort="5" style="display:none">5</td>
+          <td data-col="jugador" data-sort="Skutta, Bernd, Dr.">
             <span title="GER">🇩🇪</span> <a href="jugador-9.html"><b>Skutta, Bernd, Dr.</b></a>
           </td>
-          <td class="num">1908</td>
-          <td class="num">1959</td>
-          <td>—</td>
-          <td class="small">Absoluto · Veterano +65</td>
+          <td class="num" data-col="elo" data-sort="1908">1908</td>
+          <td class="num" data-col="year" data-sort="1959">1959</td>
+          <td data-col="club" data-sort="">—</td>
+          <td class="small" data-col="cat" data-sort="Veterano +65">Veterano +65</td>
+          <td data-col="fed" data-sort="GER" style="display:none"><span title="GER">🇩🇪</span> GER</td>
         </tr>
       
         <tr data-buscar="Blazquez Murez, Jose Antonio  22232648 ESP 1965" >
-          <td class="num">6</td>
-          <td>
+          <td class="num" data-col="tpn" data-sort="6" style="display:none">6</td>
+          <td data-col="jugador" data-sort="Blazquez Murez, Jose Antonio">
             <span title="ESP">🇪🇸</span> <a href="jugador-10.html"><b>Blazquez Murez, Jose Antonio</b></a>
           </td>
-          <td class="num">1862</td>
-          <td class="num">1965</td>
-          <td>—</td>
-          <td class="small">Absoluto · Veterano +50</td>
+          <td class="num" data-col="elo" data-sort="1862">1862</td>
+          <td class="num" data-col="year" data-sort="1965">1965</td>
+          <td data-col="club" data-sort="">—</td>
+          <td class="small" data-col="cat" data-sort="Veterano +50">Veterano +50</td>
+          <td data-col="fed" data-sort="ESP" style="display:none"><span title="ESP">🇪🇸</span> ESP</td>
         </tr>
       
         <tr data-buscar="Fernandez Perez, Pablo  553004035 ESP 2006" >
-          <td class="num">7</td>
-          <td>
+          <td class="num" data-col="tpn" data-sort="7" style="display:none">7</td>
+          <td data-col="jugador" data-sort="Fernandez Perez, Pablo">
             <span title="ESP">🇪🇸</span> <a href="jugador-11.html"><b>Fernandez Perez, Pablo</b></a>
           </td>
-          <td class="num">1861</td>
-          <td class="num">2006</td>
-          <td>—</td>
-          <td class="small">Absoluto</td>
+          <td class="num" data-col="elo" data-sort="1861">1861</td>
+          <td class="num" data-col="year" data-sort="2006">2006</td>
+          <td data-col="club" data-sort="">—</td>
+          <td class="small" data-col="cat" data-sort="">—</td>
+          <td data-col="fed" data-sort="ESP" style="display:none"><span title="ESP">🇪🇸</span> ESP</td>
         </tr>
       
         <tr data-buscar="Iriarte Exposito, Mateo  94703922 ESP 2015" >
-          <td class="num">8</td>
-          <td>
+          <td class="num" data-col="tpn" data-sort="8" style="display:none">8</td>
+          <td data-col="jugador" data-sort="Iriarte Exposito, Mateo">
             <span title="ESP">🇪🇸</span> <a href="jugador-12.html"><b>Iriarte Exposito, Mateo</b></a>
           </td>
-          <td class="num">1753</td>
-          <td class="num">2015</td>
-          <td>—</td>
-          <td class="small">Sub-14</td>
+          <td class="num" data-col="elo" data-sort="1753">1753</td>
+          <td class="num" data-col="year" data-sort="2015">2015</td>
+          <td data-col="club" data-sort="">—</td>
+          <td class="small" data-col="cat" data-sort="Sub-14">Sub-14</td>
+          <td data-col="fed" data-sort="ESP" style="display:none"><span title="ESP">🇪🇸</span> ESP</td>
         </tr>
       
         <tr data-buscar="Iriarte Callejas, Joaquin  2298120 ESP 1968" >
-          <td class="num">9</td>
-          <td>
+          <td class="num" data-col="tpn" data-sort="9" style="display:none">9</td>
+          <td data-col="jugador" data-sort="Iriarte Callejas, Joaquin">
             <span title="ESP">🇪🇸</span> <a href="jugador-13.html"><b>Iriarte Callejas, Joaquin</b></a>
           </td>
-          <td class="num">1734</td>
-          <td class="num">1968</td>
-          <td>—</td>
-          <td class="small">Absoluto · Veterano +50</td>
+          <td class="num" data-col="elo" data-sort="1734">1734</td>
+          <td class="num" data-col="year" data-sort="1968">1968</td>
+          <td data-col="club" data-sort="">—</td>
+          <td class="small" data-col="cat" data-sort="Veterano +50">Veterano +50</td>
+          <td data-col="fed" data-sort="ESP" style="display:none"><span title="ESP">🇪🇸</span> ESP</td>
         </tr>
       
         <tr data-buscar="Blanco Cruz, Miguel Angel  94795460 ESP 2015" >
-          <td class="num">10</td>
-          <td>
+          <td class="num" data-col="tpn" data-sort="10" style="display:none">10</td>
+          <td data-col="jugador" data-sort="Blanco Cruz, Miguel Angel">
             <span title="ESP">🇪🇸</span> <a href="jugador-14.html"><b>Blanco Cruz, Miguel Angel</b></a>
           </td>
-          <td class="num">1731</td>
-          <td class="num">2015</td>
-          <td>—</td>
-          <td class="small">Sub-14</td>
+          <td class="num" data-col="elo" data-sort="1731">1731</td>
+          <td class="num" data-col="year" data-sort="2015">2015</td>
+          <td data-col="club" data-sort="">—</td>
+          <td class="small" data-col="cat" data-sort="Sub-14">Sub-14</td>
+          <td data-col="fed" data-sort="ESP" style="display:none"><span title="ESP">🇪🇸</span> ESP</td>
         </tr>
       
         <tr data-buscar="Perez Garcia, Gabriel  553084896 ESP 2014" >
-          <td class="num">11</td>
-          <td>
+          <td class="num" data-col="tpn" data-sort="11" style="display:none">11</td>
+          <td data-col="jugador" data-sort="Perez Garcia, Gabriel">
             <span title="ESP">🇪🇸</span> <a href="jugador-15.html"><b>Perez Garcia, Gabriel</b></a>
           </td>
-          <td class="num">1674</td>
-          <td class="num">2014</td>
-          <td>—</td>
-          <td class="small">Sub-14</td>
+          <td class="num" data-col="elo" data-sort="1674">1674</td>
+          <td class="num" data-col="year" data-sort="2014">2014</td>
+          <td data-col="club" data-sort="">—</td>
+          <td class="small" data-col="cat" data-sort="Sub-14">Sub-14</td>
+          <td data-col="fed" data-sort="ESP" style="display:none"><span title="ESP">🇪🇸</span> ESP</td>
         </tr>
       
         <tr data-buscar="Francisco Mora, Pablo  523009292 ESP 2013" >
-          <td class="num">12</td>
-          <td>
+          <td class="num" data-col="tpn" data-sort="12" style="display:none">12</td>
+          <td data-col="jugador" data-sort="Francisco Mora, Pablo">
             <span title="ESP">🇪🇸</span> <a href="jugador-16.html"><b>Francisco Mora, Pablo</b></a>
           </td>
-          <td class="num">1672</td>
-          <td class="num">2013</td>
-          <td>—</td>
-          <td class="small">Sub-16</td>
+          <td class="num" data-col="elo" data-sort="1672">1672</td>
+          <td class="num" data-col="year" data-sort="2013">2013</td>
+          <td data-col="club" data-sort="">—</td>
+          <td class="small" data-col="cat" data-sort="Sub-16">Sub-16</td>
+          <td data-col="fed" data-sort="ESP" style="display:none"><span title="ESP">🇪🇸</span> ESP</td>
         </tr>
       
         <tr data-buscar="Valentine, Tim  458538 ENG 1975" >
-          <td class="num">13</td>
-          <td>
+          <td class="num" data-col="tpn" data-sort="13" style="display:none">13</td>
+          <td data-col="jugador" data-sort="Valentine, Tim">
             <span title="ENG">🏴󠁧󠁢󠁥󠁮󠁧󠁿</span> <a href="jugador-17.html"><b>Valentine, Tim</b></a>
           </td>
-          <td class="num">1659</td>
-          <td class="num">1975</td>
-          <td>—</td>
-          <td class="small">Absoluto · Veterano +50</td>
+          <td class="num" data-col="elo" data-sort="1659">1659</td>
+          <td class="num" data-col="year" data-sort="1975">1975</td>
+          <td data-col="club" data-sort="">—</td>
+          <td class="small" data-col="cat" data-sort="Veterano +50">Veterano +50</td>
+          <td data-col="fed" data-sort="ENG" style="display:none"><span title="ENG">🏴󠁧󠁢󠁥󠁮󠁧󠁿</span> ENG</td>
         </tr>
       
         <tr data-buscar="Oramas Medina, Miguel  94750165 ESP 2011" >
-          <td class="num">14</td>
-          <td>
+          <td class="num" data-col="tpn" data-sort="14" style="display:none">14</td>
+          <td data-col="jugador" data-sort="Oramas Medina, Miguel">
             <span title="ESP">🇪🇸</span> <a href="jugador-18.html"><b>Oramas Medina, Miguel</b></a>
           </td>
-          <td class="num">1625</td>
-          <td class="num">2011</td>
-          <td>—</td>
-          <td class="small">Sub-18</td>
+          <td class="num" data-col="elo" data-sort="1625">1625</td>
+          <td class="num" data-col="year" data-sort="2011">2011</td>
+          <td data-col="club" data-sort="">—</td>
+          <td class="small" data-col="cat" data-sort="Sub-18">Sub-18</td>
+          <td data-col="fed" data-sort="ESP" style="display:none"><span title="ESP">🇪🇸</span> ESP</td>
         </tr>
       
         <tr data-buscar="Nuevo Cabezas, Antonio  24523879 ESP 1953" >
-          <td class="num">15</td>
-          <td>
+          <td class="num" data-col="tpn" data-sort="15" style="display:none">15</td>
+          <td data-col="jugador" data-sort="Nuevo Cabezas, Antonio">
             <span title="ESP">🇪🇸</span> <a href="jugador-19.html"><b>Nuevo Cabezas, Antonio</b></a>
           </td>
-          <td class="num">1607</td>
-          <td class="num">1953</td>
-          <td>—</td>
-          <td class="small">Absoluto · Veterano +65</td>
+          <td class="num" data-col="elo" data-sort="1607">1607</td>
+          <td class="num" data-col="year" data-sort="1953">1953</td>
+          <td data-col="club" data-sort="">—</td>
+          <td class="small" data-col="cat" data-sort="Veterano +65">Veterano +65</td>
+          <td data-col="fed" data-sort="ESP" style="display:none"><span title="ESP">🇪🇸</span> ESP</td>
         </tr>
       
         <tr data-buscar="Izquierdo Lecerf, Pablo Thibault  553013425 ESP 2017" >
-          <td class="num">16</td>
-          <td>
+          <td class="num" data-col="tpn" data-sort="16" style="display:none">16</td>
+          <td data-col="jugador" data-sort="Izquierdo Lecerf, Pablo Thibault">
             <span title="ESP">🇪🇸</span> <a href="jugador-20.html"><b>Izquierdo Lecerf, Pablo Thibault</b></a>
           </td>
-          <td class="num">1582</td>
-          <td class="num">2017</td>
-          <td>—</td>
-          <td class="small">Sub-12</td>
+          <td class="num" data-col="elo" data-sort="1582">1582</td>
+          <td class="num" data-col="year" data-sort="2017">2017</td>
+          <td data-col="club" data-sort="">—</td>
+          <td class="small" data-col="cat" data-sort="Sub-12">Sub-12</td>
+          <td data-col="fed" data-sort="ESP" style="display:none"><span title="ESP">🇪🇸</span> ESP</td>
         </tr>
       
         <tr data-buscar="Luis Jimenez, Carlos  94784710 ESP 2015" >
-          <td class="num">17</td>
-          <td>
+          <td class="num" data-col="tpn" data-sort="17" style="display:none">17</td>
+          <td data-col="jugador" data-sort="Luis Jimenez, Carlos">
             <span title="ESP">🇪🇸</span> <a href="jugador-21.html"><b>Luis Jimenez, Carlos</b></a>
           </td>
-          <td class="num">1582</td>
-          <td class="num">2015</td>
-          <td>—</td>
-          <td class="small">Sub-14</td>
+          <td class="num" data-col="elo" data-sort="1582">1582</td>
+          <td class="num" data-col="year" data-sort="2015">2015</td>
+          <td data-col="club" data-sort="">—</td>
+          <td class="small" data-col="cat" data-sort="Sub-14">Sub-14</td>
+          <td data-col="fed" data-sort="ESP" style="display:none"><span title="ESP">🇪🇸</span> ESP</td>
         </tr>
       
         <tr data-buscar="Luis Garcia, Rodrigo  535027975 ESP 2014" >
-          <td class="num">18</td>
-          <td>
+          <td class="num" data-col="tpn" data-sort="18" style="display:none">18</td>
+          <td data-col="jugador" data-sort="Luis Garcia, Rodrigo">
             <span title="ESP">🇪🇸</span> <a href="jugador-22.html"><b>Luis Garcia, Rodrigo</b></a>
           </td>
-          <td class="num">1579</td>
-          <td class="num">2014</td>
-          <td>—</td>
-          <td class="small">Sub-14</td>
+          <td class="num" data-col="elo" data-sort="1579">1579</td>
+          <td class="num" data-col="year" data-sort="2014">2014</td>
+          <td data-col="club" data-sort="">—</td>
+          <td class="small" data-col="cat" data-sort="Sub-14">Sub-14</td>
+          <td data-col="fed" data-sort="ESP" style="display:none"><span title="ESP">🇪🇸</span> ESP</td>
         </tr>
       
         <tr data-buscar="Glybin, Denis  34461078 FID 1981" >
-          <td class="num">19</td>
-          <td>
-            <span title="FID"><img class="bandera" src="bandera-fide.svg?v=202612201830" alt="FIDE" title="FIDE"></span> <a href="jugador-23.html"><b>Glybin, Denis</b></a>
+          <td class="num" data-col="tpn" data-sort="19" style="display:none">19</td>
+          <td data-col="jugador" data-sort="Glybin, Denis">
+            <span title="FID"><img class="bandera" src="bandera-fide.svg?v=202612201837" alt="FIDE" title="FIDE"></span> <a href="jugador-23.html"><b>Glybin, Denis</b></a>
           </td>
-          <td class="num">1546</td>
-          <td class="num">1981</td>
-          <td>—</td>
-          <td class="small">Absoluto</td>
+          <td class="num" data-col="elo" data-sort="1546">1546</td>
+          <td class="num" data-col="year" data-sort="1981">1981</td>
+          <td data-col="club" data-sort="">—</td>
+          <td class="small" data-col="cat" data-sort="">—</td>
+          <td data-col="fed" data-sort="FID" style="display:none"><span title="FID"><img class="bandera" src="bandera-fide.svg?v=202612201837" alt="FIDE" title="FIDE"></span> FID</td>
         </tr>
       
         <tr data-buscar="Gonzalez Martin, Pablo 2013  94750130 ESP 2013" >
-          <td class="num">20</td>
-          <td>
+          <td class="num" data-col="tpn" data-sort="20" style="display:none">20</td>
+          <td data-col="jugador" data-sort="Gonzalez Martin, Pablo 2013">
             <span title="ESP">🇪🇸</span> <a href="jugador-24.html"><b>Gonzalez Martin, Pablo 2013</b></a>
           </td>
-          <td class="num">1527</td>
-          <td class="num">2013</td>
-          <td>—</td>
-          <td class="small">Sub-16</td>
+          <td class="num" data-col="elo" data-sort="1527">1527</td>
+          <td class="num" data-col="year" data-sort="2013">2013</td>
+          <td data-col="club" data-sort="">—</td>
+          <td class="small" data-col="cat" data-sort="Sub-16">Sub-16</td>
+          <td data-col="fed" data-sort="ESP" style="display:none"><span title="ESP">🇪🇸</span> ESP</td>
         </tr>
       
         <tr data-buscar="Sialer Perez, Ian  553012151 ESP 2013" >
-          <td class="num">21</td>
-          <td>
+          <td class="num" data-col="tpn" data-sort="21" style="display:none">21</td>
+          <td data-col="jugador" data-sort="Sialer Perez, Ian">
             <span title="ESP">🇪🇸</span> <a href="jugador-25.html"><b>Sialer Perez, Ian</b></a>
           </td>
-          <td class="num">1499</td>
-          <td class="num">2013</td>
-          <td>—</td>
-          <td class="small">Sub-16</td>
+          <td class="num" data-col="elo" data-sort="1499">1499</td>
+          <td class="num" data-col="year" data-sort="2013">2013</td>
+          <td data-col="club" data-sort="">—</td>
+          <td class="small" data-col="cat" data-sort="Sub-16">Sub-16</td>
+          <td data-col="fed" data-sort="ESP" style="display:none"><span title="ESP">🇪🇸</span> ESP</td>
         </tr>
       
         <tr data-buscar="Yanes Trujillo, Martina  535027711 ESP 2014" >
-          <td class="num">22</td>
-          <td>
+          <td class="num" data-col="tpn" data-sort="22" style="display:none">22</td>
+          <td data-col="jugador" data-sort="Yanes Trujillo, Martina">
             <span title="ESP">🇪🇸</span> <a href="jugador-26.html"><b>Yanes Trujillo, Martina</b></a>
           </td>
-          <td class="num">1471</td>
-          <td class="num">2014</td>
-          <td>—</td>
-          <td class="small">Sub-14</td>
+          <td class="num" data-col="elo" data-sort="1471">1471</td>
+          <td class="num" data-col="year" data-sort="2014">2014</td>
+          <td data-col="club" data-sort="">—</td>
+          <td class="small" data-col="cat" data-sort="Sub-14">Sub-14</td>
+          <td data-col="fed" data-sort="ESP" style="display:none"><span title="ESP">🇪🇸</span> ESP</td>
         </tr>
       
         <tr data-buscar="Luis Garcia, Guillermo  535027967 ESP 2017" >
-          <td class="num">23</td>
-          <td>
+          <td class="num" data-col="tpn" data-sort="23" style="display:none">23</td>
+          <td data-col="jugador" data-sort="Luis Garcia, Guillermo">
             <span title="ESP">🇪🇸</span> <a href="jugador-27.html"><b>Luis Garcia, Guillermo</b></a>
           </td>
-          <td class="num">1446</td>
-          <td class="num">2017</td>
-          <td>—</td>
-          <td class="small">Sub-12</td>
+          <td class="num" data-col="elo" data-sort="1446">1446</td>
+          <td class="num" data-col="year" data-sort="2017">2017</td>
+          <td data-col="club" data-sort="">—</td>
+          <td class="small" data-col="cat" data-sort="Sub-12">Sub-12</td>
+          <td data-col="fed" data-sort="ESP" style="display:none"><span title="ESP">🇪🇸</span> ESP</td>
         </tr>
       
         <tr data-buscar="Dominguez Barrios, Daniel   ESP 1998" >
-          <td class="num">24</td>
-          <td>
+          <td class="num" data-col="tpn" data-sort="24" style="display:none">24</td>
+          <td data-col="jugador" data-sort="Dominguez Barrios, Daniel">
             <span title="ESP">🇪🇸</span> <a href="jugador-28.html"><b>Dominguez Barrios, Daniel</b></a>
           </td>
-          <td class="num">—</td>
-          <td class="num">1998</td>
-          <td>—</td>
-          <td class="small">Absoluto · Sin Elo</td>
+          <td class="num" data-col="elo" data-sort="0">—</td>
+          <td class="num" data-col="year" data-sort="1998">1998</td>
+          <td data-col="club" data-sort="">—</td>
+          <td class="small" data-col="cat" data-sort="Sin Elo">Sin Elo</td>
+          <td data-col="fed" data-sort="ESP" style="display:none"><span title="ESP">🇪🇸</span> ESP</td>
         </tr>
       
         <tr data-buscar="Durban Galnares, Fernando  553086627 ESP 1979" >
-          <td class="num">25</td>
-          <td>
+          <td class="num" data-col="tpn" data-sort="25" style="display:none">25</td>
+          <td data-col="jugador" data-sort="Durban Galnares, Fernando">
             <span title="ESP">🇪🇸</span> <a href="jugador-29.html"><b>Durban Galnares, Fernando</b></a>
           </td>
-          <td class="num">—</td>
-          <td class="num">1979</td>
-          <td>—</td>
-          <td class="small">Absoluto · Sin Elo</td>
+          <td class="num" data-col="elo" data-sort="0">—</td>
+          <td class="num" data-col="year" data-sort="1979">1979</td>
+          <td data-col="club" data-sort="">—</td>
+          <td class="small" data-col="cat" data-sort="Sin Elo">Sin Elo</td>
+          <td data-col="fed" data-sort="ESP" style="display:none"><span title="ESP">🇪🇸</span> ESP</td>
         </tr>
       
         <tr data-buscar="Durban Tangarife, Alejandro  553086635 ESP 2017" >
-          <td class="num">26</td>
-          <td>
+          <td class="num" data-col="tpn" data-sort="26" style="display:none">26</td>
+          <td data-col="jugador" data-sort="Durban Tangarife, Alejandro">
             <span title="ESP">🇪🇸</span> <a href="jugador-30.html"><b>Durban Tangarife, Alejandro</b></a>
           </td>
-          <td class="num">—</td>
-          <td class="num">2017</td>
-          <td>—</td>
-          <td class="small">Sub-12 · Sin Elo</td>
+          <td class="num" data-col="elo" data-sort="0">—</td>
+          <td class="num" data-col="year" data-sort="2017">2017</td>
+          <td data-col="club" data-sort="">—</td>
+          <td class="small" data-col="cat" data-sort="Sub-12 Sin Elo">Sub-12 · Sin Elo</td>
+          <td data-col="fed" data-sort="ESP" style="display:none"><span title="ESP">🇪🇸</span> ESP</td>
         </tr>
       
         <tr data-buscar="Garcia Perez, Maby   ESP 2000" >
-          <td class="num">27</td>
-          <td>
+          <td class="num" data-col="tpn" data-sort="27" style="display:none">27</td>
+          <td data-col="jugador" data-sort="Garcia Perez, Maby">
             <span title="ESP">🇪🇸</span> <a href="jugador-31.html"><b>Garcia Perez, Maby</b></a>
           </td>
-          <td class="num">—</td>
-          <td class="num">2000</td>
-          <td>—</td>
-          <td class="small">Absoluto · Sin Elo</td>
+          <td class="num" data-col="elo" data-sort="0">—</td>
+          <td class="num" data-col="year" data-sort="2000">2000</td>
+          <td data-col="club" data-sort="">—</td>
+          <td class="small" data-col="cat" data-sort="Sin Elo">Sin Elo</td>
+          <td data-col="fed" data-sort="ESP" style="display:none"><span title="ESP">🇪🇸</span> ESP</td>
         </tr>
       
         <tr data-buscar="Garcia Rodriguez, David  553080750 ESP 2011" >
-          <td class="num">28</td>
-          <td>
+          <td class="num" data-col="tpn" data-sort="28" style="display:none">28</td>
+          <td data-col="jugador" data-sort="Garcia Rodriguez, David">
             <span title="ESP">🇪🇸</span> <a href="jugador-32.html"><b>Garcia Rodriguez, David</b></a>
           </td>
-          <td class="num">—</td>
-          <td class="num">2011</td>
-          <td>—</td>
-          <td class="small">Sub-18 · Sin Elo</td>
+          <td class="num" data-col="elo" data-sort="0">—</td>
+          <td class="num" data-col="year" data-sort="2011">2011</td>
+          <td data-col="club" data-sort="">—</td>
+          <td class="small" data-col="cat" data-sort="Sub-18 Sin Elo">Sub-18 · Sin Elo</td>
+          <td data-col="fed" data-sort="ESP" style="display:none"><span title="ESP">🇪🇸</span> ESP</td>
         </tr>
       
         <tr data-buscar="Hernandez Hernandez, Ian   ESP 2014" >
-          <td class="num">29</td>
-          <td>
+          <td class="num" data-col="tpn" data-sort="29" style="display:none">29</td>
+          <td data-col="jugador" data-sort="Hernandez Hernandez, Ian">
             <span title="ESP">🇪🇸</span> <a href="jugador-33.html"><b>Hernandez Hernandez, Ian</b></a>
           </td>
-          <td class="num">—</td>
-          <td class="num">2014</td>
-          <td>—</td>
-          <td class="small">Sub-14 · Sin Elo</td>
+          <td class="num" data-col="elo" data-sort="0">—</td>
+          <td class="num" data-col="year" data-sort="2014">2014</td>
+          <td data-col="club" data-sort="">—</td>
+          <td class="small" data-col="cat" data-sort="Sub-14 Sin Elo">Sub-14 · Sin Elo</td>
+          <td data-col="fed" data-sort="ESP" style="display:none"><span title="ESP">🇪🇸</span> ESP</td>
         </tr>
       
         <tr data-buscar="Herrera Bethencourt, Yael Jesus  553084012 ESP 2016" >
-          <td class="num">30</td>
-          <td>
+          <td class="num" data-col="tpn" data-sort="30" style="display:none">30</td>
+          <td data-col="jugador" data-sort="Herrera Bethencourt, Yael Jesus">
             <span title="ESP">🇪🇸</span> <a href="jugador-34.html"><b>Herrera Bethencourt, Yael Jesus</b></a>
           </td>
-          <td class="num">—</td>
-          <td class="num">2016</td>
-          <td>—</td>
-          <td class="small">Sub-12 · Sin Elo</td>
+          <td class="num" data-col="elo" data-sort="0">—</td>
+          <td class="num" data-col="year" data-sort="2016">2016</td>
+          <td data-col="club" data-sort="">—</td>
+          <td class="small" data-col="cat" data-sort="Sub-12 Sin Elo">Sub-12 · Sin Elo</td>
+          <td data-col="fed" data-sort="ESP" style="display:none"><span title="ESP">🇪🇸</span> ESP</td>
         </tr>
       
         <tr data-buscar="Jordan Palmero, Marcos  535027924 ESP 2013" >
-          <td class="num">31</td>
-          <td>
+          <td class="num" data-col="tpn" data-sort="31" style="display:none">31</td>
+          <td data-col="jugador" data-sort="Jordan Palmero, Marcos">
             <span title="ESP">🇪🇸</span> <a href="jugador-35.html"><b>Jordan Palmero, Marcos</b></a>
           </td>
-          <td class="num">—</td>
-          <td class="num">2013</td>
-          <td>—</td>
-          <td class="small">Sub-16 · Sin Elo</td>
+          <td class="num" data-col="elo" data-sort="0">—</td>
+          <td class="num" data-col="year" data-sort="2013">2013</td>
+          <td data-col="club" data-sort="">—</td>
+          <td class="small" data-col="cat" data-sort="Sub-16 Sin Elo">Sub-16 · Sin Elo</td>
+          <td data-col="fed" data-sort="ESP" style="display:none"><span title="ESP">🇪🇸</span> ESP</td>
         </tr>
       
         <tr data-buscar="Padilla Cairos, Naima  94750106 ESP 2014" >
-          <td class="num">32</td>
-          <td>
+          <td class="num" data-col="tpn" data-sort="32" style="display:none">32</td>
+          <td data-col="jugador" data-sort="Padilla Cairos, Naima">
             <span title="ESP">🇪🇸</span> <a href="jugador-36.html"><b>Padilla Cairos, Naima</b></a>
           </td>
-          <td class="num">—</td>
-          <td class="num">2014</td>
-          <td>—</td>
-          <td class="small">Sub-14 · Sin Elo</td>
+          <td class="num" data-col="elo" data-sort="0">—</td>
+          <td class="num" data-col="year" data-sort="2014">2014</td>
+          <td data-col="club" data-sort="">—</td>
+          <td class="small" data-col="cat" data-sort="Sub-14 Sin Elo">Sub-14 · Sin Elo</td>
+          <td data-col="fed" data-sort="ESP" style="display:none"><span title="ESP">🇪🇸</span> ESP</td>
         </tr>
       
         <tr data-buscar="Perdomo Dominguez, Nestor  553077970 ESP 2019" >
-          <td class="num">33</td>
-          <td>
+          <td class="num" data-col="tpn" data-sort="33" style="display:none">33</td>
+          <td data-col="jugador" data-sort="Perdomo Dominguez, Nestor">
             <span title="ESP">🇪🇸</span> <a href="jugador-37.html"><b>Perdomo Dominguez, Nestor</b></a>
           </td>
-          <td class="num">—</td>
-          <td class="num">2019</td>
-          <td>—</td>
-          <td class="small">Sub-10 · Sin Elo</td>
+          <td class="num" data-col="elo" data-sort="0">—</td>
+          <td class="num" data-col="year" data-sort="2019">2019</td>
+          <td data-col="club" data-sort="">—</td>
+          <td class="small" data-col="cat" data-sort="Sub-10 Sin Elo">Sub-10 · Sin Elo</td>
+          <td data-col="fed" data-sort="ESP" style="display:none"><span title="ESP">🇪🇸</span> ESP</td>
         </tr>
       
         <tr data-buscar="Rodriguez Perez, Yoel   ESP 2000" >
-          <td class="num">34</td>
-          <td>
+          <td class="num" data-col="tpn" data-sort="34" style="display:none">34</td>
+          <td data-col="jugador" data-sort="Rodriguez Perez, Yoel">
             <span title="ESP">🇪🇸</span> <a href="jugador-38.html"><b>Rodriguez Perez, Yoel</b></a>
           </td>
-          <td class="num">—</td>
-          <td class="num">2000</td>
-          <td>—</td>
-          <td class="small">Absoluto · Sin Elo</td>
+          <td class="num" data-col="elo" data-sort="0">—</td>
+          <td class="num" data-col="year" data-sort="2000">2000</td>
+          <td data-col="club" data-sort="">—</td>
+          <td class="small" data-col="cat" data-sort="Sin Elo">Sin Elo</td>
+          <td data-col="fed" data-sort="ESP" style="display:none"><span title="ESP">🇪🇸</span> ESP</td>
         </tr>
       
       </tbody>
@@ -485,6 +548,68 @@
     pinta();
   });
   pinta();
+  // lupa: filtrar filas
+  function norm(s) { return (s || '').toString().normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(); }
+  document.querySelectorAll('input[data-filtra]').forEach(function (inp) {
+    var tabla = document.querySelector(inp.getAttribute('data-filtra'));
+    if (!tabla) return;
+    var filas = Array.prototype.slice.call(tabla.querySelectorAll('tbody tr'));
+    filas.forEach(function (tr) { tr.setAttribute('data-busq', norm(tr.getAttribute('data-buscar') || tr.textContent)); });
+    var cont = document.getElementById(inp.getAttribute('data-contador') || '');
+    function filtrar() {
+      var toks = norm(inp.value).split(/\s+/).filter(Boolean);
+      var vis = 0;
+      filas.forEach(function (tr) {
+        var ok = toks.every(function (t) { return (tr.getAttribute('data-busq') || '').indexOf(t) >= 0; });
+        tr.style.display = ok ? '' : 'none';
+        if (ok) vis++;
+      });
+      if (cont) cont.textContent = toks.length ? (vis + ' de ' + filas.length + ' jugadores') : '';
+    }
+    inp.addEventListener('input', filtrar);
+  });
+  // columnas configurables y orden al pulsar cabecera
+  document.querySelectorAll('table[data-configurable]').forEach(function (tabla) {
+    var id = tabla.getAttribute('data-configurable');
+    var clave = 'et_cols_' + id;
+    var cfg = {};
+    try { cfg = JSON.parse(localStorage.getItem(clave) || '{}') || {}; } catch (e) { cfg = {}; }
+    function casillas() { return document.querySelectorAll('input[data-col-toggle][data-tabla="' + id + '"]'); }
+    function aplica() {
+      tabla.querySelectorAll('[data-col]').forEach(function (el) {
+        el.style.display = (cfg[el.getAttribute('data-col')] === false) ? 'none' : '';
+      });
+      casillas().forEach(function (ch) { ch.checked = (cfg[ch.getAttribute('data-col-toggle')] !== false); });
+    }
+    casillas().forEach(function (ch) {
+      ch.addEventListener('change', function () {
+        cfg[ch.getAttribute('data-col-toggle')] = ch.checked;
+        try { localStorage.setItem(clave, JSON.stringify(cfg)); } catch (e) {}
+        aplica();
+      });
+    });
+    aplica();
+    var tbody = tabla.querySelector('tbody');
+    tabla.querySelectorAll('th[data-sort-click]').forEach(function (th) {
+      var col = th.getAttribute('data-sort-click');
+      th.style.cursor = 'pointer';
+      th.addEventListener('click', function () {
+        var dir = th.getAttribute('data-dir') === 'asc' ? -1 : 1;
+        var filas = Array.prototype.slice.call(tbody.querySelectorAll('tr'));
+        filas.sort(function (a, b) {
+          var ca = a.querySelector('[data-col="' + col + '"]');
+          var cb = b.querySelector('[data-col="' + col + '"]');
+          var va = ca ? (ca.getAttribute('data-sort') || ca.textContent) : '';
+          var vb = cb ? (cb.getAttribute('data-sort') || cb.textContent) : '';
+          var na = parseFloat(String(va).replace(',', '.'));
+          var nb = parseFloat(String(vb).replace(',', '.'));
+          if (!isNaN(na) && !isNaN(nb) && String(va).trim() !== '' && String(vb).trim() !== '') return (na - nb) * dir;
+          return norm(va).localeCompare(norm(vb)) * dir;
+        });
+        filas.forEach(function (tr) { tbody.appendChild(tr); });
+      });
+    });
+  });
 })();
 </script>
 </body>
