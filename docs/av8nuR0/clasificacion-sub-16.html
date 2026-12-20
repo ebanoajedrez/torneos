@@ -1,0 +1,670 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clasificación · Blitz Reyes Magos Ébano 2027 </title>
+  <script>
+    /* aplica el aspecto guardado antes de pintar (sin parpadeo) */
+    (function () {
+      try {
+        var m = localStorage.getItem('et_modo') || 'claro';
+        var c = localStorage.getItem('et_color') || 'verde';
+        document.documentElement.setAttribute('data-modo', m);
+        document.documentElement.setAttribute('data-color', c);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="icon" type="image/png" href="icono.png?v=202612202010">
+  <link rel="stylesheet" href="estilo.css?v=202612202010">
+<meta http-equiv="refresh" content="30"></head>
+<body class="pub">
+
+
+
+<header class="top">
+  <a class="brand" href="index.html"><img class="brand-logo" src="icono.png?v=202612202010" alt=""><span>ÉbanoTournament</span></a><span class="actualizado" style="font-size:.72rem;font-weight:400;opacity:.75;margin-left:10px">Actualizado a 20/12 20:10</span>
+  <nav class="topnav">
+<a href="index.html">← Blitz Reyes Magos Ébano 2027 </a>
+<a href="proximas.html">Próxima ronda</a>
+<a href="jugadores.html">Jugadores</a>
+</nav>
+  <div class="theme-tools">
+    <select id="color-sel" aria-label="Color de la aplicación" title="Color de la aplicación">
+      <option value="verde">Verde</option>
+      <option value="azul">Azul</option>
+      <option value="vino">Vino</option>
+      <option value="grafito">Grafito</option>
+    </select>
+    <button type="button" id="modo-btn" title="Modo claro / oscuro" aria-label="Cambiar modo claro u oscuro">☀️</button>
+  </div>
+</header>
+
+<main class="wrap wrap-pub">
+  
+  
+
+
+<div class="hero">
+  <span class="pill">Suizo · Blitz · ronda 4</span>
+  <h1>Blitz Reyes Magos Ébano 2027 </h1>
+  <div class="meta"><span>Clasificación · Sub-16 tras la ronda 4</span></div>
+</div>
+
+
+<div class="tabs">
+  <a href="index.html" class="">Inicio</a>
+  <a href="clasificacion.html" class="active">Clasificación</a>
+  <a href="proximas.html" class="">Próxima ronda</a>
+  <a href="jugadores.html" class="">Jugadores</a>
+  <a href="cuadro.html" class="">Cuadro</a>
+</div>
+
+<form method="get" class="card tight">
+  <div class="row">
+    <label for="cat" style="margin:0">Clasificación de:</label>
+    <select id="cat" name="cat" data-autosubmit style="max-width:250px">
+      <option value="todos" >Todos los jugadores</option>
+      
+      <optgroup label="Elo">
+        
+        <option value="sub-2000" >Elo sub-2000</option>
+        
+        <option value="sub-1800" >Elo sub-1800</option>
+        
+        <option value="sub-1600" >Elo sub-1600</option>
+        
+        <option value="sin-elo" >Sin Elo</option>
+        
+      </optgroup>
+      
+      <optgroup label="Edad">
+        
+        <option value="sub-8" >Sub-8</option>
+        
+        <option value="sub-10" >Sub-10</option>
+        
+        <option value="sub-12" >Sub-12</option>
+        
+        <option value="sub-14" >Sub-14</option>
+        
+        <option value="sub-16" selected>Sub-16</option>
+        
+        <option value="sub-18" >Sub-18</option>
+        
+      </optgroup>
+      
+      <optgroup label="Veteranía">
+        
+        <option value="veterano-50" >Veteranos +50</option>
+        
+        <option value="veterano-65" >Veteranos +65</option>
+        
+      </optgroup>
+      
+      <optgroup label="Sexo">
+        
+        <option value="femenino" >Femenino</option>
+        
+      </optgroup>
+      
+    </select>
+    <noscript><button class="btn small" type="submit">Ver</button></noscript>
+  </div>
+</form>
+
+
+<div class="tabs">
+  
+    <a href="clasificacion.html?cat=sub-16&hasta=1"
+       class="">Tras ronda 1</a>
+  
+    <a href="clasificacion.html?cat=sub-16&hasta=2"
+       class="">Tras ronda 2</a>
+  
+    <a href="clasificacion.html?cat=sub-16&hasta=3"
+       class="">Tras ronda 3</a>
+  
+    <a href="clasificacion-sub-16.html"
+       class="active">Tras ronda 4</a>
+  
+</div>
+
+
+<div class="card">
+  
+  <div class="row" style="align-items:flex-end;gap:10px;flex-wrap:wrap;margin-bottom:8px">
+      <div class="field" style="max-width:320px;margin:0;flex:1 1 220px">
+        <label for="q-c-cont-in">🔍 Buscar jugador</label>
+        <input type="search" id="q-c-cont-in" placeholder="Apellidos o nombre" autocomplete="off" data-filtra="#tabla-clasif" data-contador="q-c-cont">
+      </div>
+      <span id="q-c-cont" class="small muted"></span>
+    </div>
+  <div class="table-wrap">
+    <table class="table-big" id="tabla-clasif">
+      <thead>
+        <tr>
+          <th class="num">Pos</th><th>Jugador</th>
+          <th class="num">Pts</th>
+          <th class="num" title="Buchholz">BH</th><th class="num" title="Puntuación progresiva">PS</th><th class="num" title="Encuentro directo">DE</th><th class="num" title="Sonneborn-Berger">SB</th>
+        </tr>
+      </thead>
+      <tbody>
+      
+        <tr data-buscar="Durban Tangarife, Alejandro  Sub-12">
+          <td class="num pos first">1</td>
+          <td>
+            <span title="ESP">🇪🇸</span> <a href="jugador-30.html"><b>Durban Tangarife, Alejandro</b></a>
+            <div class="small muted">
+              
+              
+              
+               · Sub-12
+            </div>
+          </td>
+          <td class="num score">3.5</td>
+          
+          <td class="num mono">7.0</td>
+          
+          <td class="num mono">8.0</td>
+          
+          <td class="num mono">0</td>
+          
+          <td class="num mono">6.2</td>
+          
+        </tr>
+      
+        <tr data-buscar="Sialer Perez, Ian  Sub-16">
+          <td class="num pos ">2</td>
+          <td>
+            <span title="ESP">🇪🇸</span> <a href="jugador-25.html"><b>Sialer Perez, Ian</b></a>
+            <div class="small muted">
+              
+              
+              Elo 1499
+               · Sub-16
+            </div>
+          </td>
+          <td class="num score">3.0</td>
+          
+          <td class="num mono">10.5</td>
+          
+          <td class="num mono">9.0</td>
+          
+          <td class="num mono">0</td>
+          
+          <td class="num mono">6.5</td>
+          
+        </tr>
+      
+        <tr data-buscar="Hernandez Hernandez, Ian  Sub-14">
+          <td class="num pos ">3</td>
+          <td>
+            <span title="ESP">🇪🇸</span> <a href="jugador-33.html"><b>Hernandez Hernandez, Ian</b></a>
+            <div class="small muted">
+              
+              
+              
+               · Sub-14
+            </div>
+          </td>
+          <td class="num score">3.0</td>
+          
+          <td class="num mono">10.0</td>
+          
+          <td class="num mono">8.0</td>
+          
+          <td class="num mono">0</td>
+          
+          <td class="num mono">7.0</td>
+          
+        </tr>
+      
+        <tr data-buscar="Perdomo Dominguez, Nestor  Sub-10">
+          <td class="num pos ">4</td>
+          <td>
+            <span title="ESP">🇪🇸</span> <a href="jugador-37.html"><b>Perdomo Dominguez, Nestor</b></a>
+            <div class="small muted">
+              
+              
+              
+               · Sub-10
+            </div>
+          </td>
+          <td class="num score">3.0</td>
+          
+          <td class="num mono">10.0</td>
+          
+          <td class="num mono">8.0</td>
+          
+          <td class="num mono">0</td>
+          
+          <td class="num mono">6.0</td>
+          
+        </tr>
+      
+        <tr data-buscar="Jordan Palmero, Marcos  Sub-16">
+          <td class="num pos ">5</td>
+          <td>
+            <span title="ESP">🇪🇸</span> <a href="jugador-35.html"><b>Jordan Palmero, Marcos</b></a>
+            <div class="small muted">
+              
+              
+              
+               · Sub-16
+            </div>
+          </td>
+          <td class="num score">2.5</td>
+          
+          <td class="num mono">8.0</td>
+          
+          <td class="num mono">8.0</td>
+          
+          <td class="num mono">0</td>
+          
+          <td class="num mono">3.2</td>
+          
+        </tr>
+      
+        <tr data-buscar="Herrera Bethencourt, Yael Jesus  Sub-12">
+          <td class="num pos ">6</td>
+          <td>
+            <span title="ESP">🇪🇸</span> <a href="jugador-34.html"><b>Herrera Bethencourt, Yael Jesus</b></a>
+            <div class="small muted">
+              
+              
+              
+               · Sub-12
+            </div>
+          </td>
+          <td class="num score">2.5</td>
+          
+          <td class="num mono">8.0</td>
+          
+          <td class="num mono">6.5</td>
+          
+          <td class="num mono">0</td>
+          
+          <td class="num mono">3.8</td>
+          
+        </tr>
+      
+        <tr data-buscar="Padilla Cairos, Naima  Sub-14 Femenino">
+          <td class="num pos ">7</td>
+          <td>
+            <span title="ESP">🇪🇸</span> <a href="jugador-36.html"><b>Padilla Cairos, Naima</b></a>
+            <div class="small muted">
+              
+              
+              
+               · Sub-14 · Femenino
+            </div>
+          </td>
+          <td class="num score">2.5</td>
+          
+          <td class="num mono">6.0</td>
+          
+          <td class="num mono">6.0</td>
+          
+          <td class="num mono">0</td>
+          
+          <td class="num mono">2.2</td>
+          
+        </tr>
+      
+        <tr data-buscar="Iriarte Exposito, Mateo  Sub-14">
+          <td class="num pos ">8</td>
+          <td>
+            <span title="ESP">🇪🇸</span> <a href="jugador-12.html"><b>Iriarte Exposito, Mateo</b></a>
+            <div class="small muted">
+              
+              
+              Elo 1753
+               · Sub-14
+            </div>
+          </td>
+          <td class="num score">2.0</td>
+          
+          <td class="num mono">9.0</td>
+          
+          <td class="num mono">4.0</td>
+          
+          <td class="num mono">0</td>
+          
+          <td class="num mono">3.5</td>
+          
+        </tr>
+      
+        <tr data-buscar="Francisco Mora, Pablo  Sub-16">
+          <td class="num pos ">9</td>
+          <td>
+            <span title="ESP">🇪🇸</span> <a href="jugador-16.html"><b>Francisco Mora, Pablo</b></a>
+            <div class="small muted">
+              
+              
+              Elo 1672
+               · Sub-16
+            </div>
+          </td>
+          <td class="num score">2.0</td>
+          
+          <td class="num mono">8.0</td>
+          
+          <td class="num mono">5.0</td>
+          
+          <td class="num mono">0</td>
+          
+          <td class="num mono">2.0</td>
+          
+        </tr>
+      
+        <tr data-buscar="Izquierdo Lecerf, Pablo Thibault  Sub-12">
+          <td class="num pos ">10</td>
+          <td>
+            <span title="ESP">🇪🇸</span> <a href="jugador-20.html"><b>Izquierdo Lecerf, Pablo Thibault</b></a>
+            <div class="small muted">
+              
+              
+              Elo 1582
+               · Sub-12
+            </div>
+          </td>
+          <td class="num score">2.0</td>
+          
+          <td class="num mono">8.0</td>
+          
+          <td class="num mono">5.0</td>
+          
+          <td class="num mono">0</td>
+          
+          <td class="num mono">2.0</td>
+          
+        </tr>
+      
+        <tr data-buscar="Luis Jimenez, Carlos  Sub-14">
+          <td class="num pos ">11</td>
+          <td>
+            <span title="ESP">🇪🇸</span> <a href="jugador-21.html"><b>Luis Jimenez, Carlos</b></a>
+            <div class="small muted">
+              
+              
+              Elo 1582
+               · Sub-14
+            </div>
+          </td>
+          <td class="num score">1.5</td>
+          
+          <td class="num mono">11.0</td>
+          
+          <td class="num mono">5.5</td>
+          
+          <td class="num mono">0</td>
+          
+          <td class="num mono">3.8</td>
+          
+        </tr>
+      
+        <tr data-buscar="Blanco Cruz, Miguel Angel  Sub-14">
+          <td class="num pos ">12</td>
+          <td>
+            <span title="ESP">🇪🇸</span> <a href="jugador-14.html"><b>Blanco Cruz, Miguel Angel</b></a>
+            <div class="small muted">
+              
+              
+              Elo 1731
+               · Sub-14
+            </div>
+          </td>
+          <td class="num score">1.5</td>
+          
+          <td class="num mono">8.0</td>
+          
+          <td class="num mono">4.0</td>
+          
+          <td class="num mono">0</td>
+          
+          <td class="num mono">1.8</td>
+          
+        </tr>
+      
+        <tr data-buscar="Perez Garcia, Gabriel  Sub-14">
+          <td class="num pos ">13</td>
+          <td>
+            <span title="ESP">🇪🇸</span> <a href="jugador-15.html"><b>Perez Garcia, Gabriel</b></a>
+            <div class="small muted">
+              
+              
+              Elo 1674
+               · Sub-14
+            </div>
+          </td>
+          <td class="num score">1.5</td>
+          
+          <td class="num mono">6.5</td>
+          
+          <td class="num mono">2.5</td>
+          
+          <td class="num mono">0</td>
+          
+          <td class="num mono">0.8</td>
+          
+        </tr>
+      
+        <tr data-buscar="Yanes Trujillo, Martina  Sub-14 Femenino">
+          <td class="num pos ">14</td>
+          <td>
+            <span title="ESP">🇪🇸</span> <a href="jugador-26.html"><b>Yanes Trujillo, Martina</b></a>
+            <div class="small muted">
+              
+              
+              Elo 1471
+               · Sub-14 · Femenino
+            </div>
+          </td>
+          <td class="num score">1.0</td>
+          
+          <td class="num mono">8.5</td>
+          
+          <td class="num mono">3.0</td>
+          
+          <td class="num mono">0</td>
+          
+          <td class="num mono">1.5</td>
+          
+        </tr>
+      
+        <tr data-buscar="Gonzalez Martin, Pablo 2013  Sub-16">
+          <td class="num pos ">15</td>
+          <td>
+            <span title="ESP">🇪🇸</span> <a href="jugador-24.html"><b>Gonzalez Martin, Pablo 2013</b></a>
+            <div class="small muted">
+              
+              
+              Elo 1527
+               · Sub-16
+            </div>
+          </td>
+          <td class="num score">1.0</td>
+          
+          <td class="num mono">7.5</td>
+          
+          <td class="num mono">4.0</td>
+          
+          <td class="num mono">0</td>
+          
+          <td class="num mono">1.0</td>
+          
+        </tr>
+      
+        <tr data-buscar="Mesa Rodriguez, Antonio  Sub-16">
+          <td class="num pos ">16</td>
+          <td>
+            <span title="ESP">🇪🇸</span> <a href="jugador-7.html"><b>Mesa Rodriguez, Antonio</b></a>
+            <div class="small muted">
+              
+              
+              Elo 1963
+               · Sub-16
+            </div>
+          </td>
+          <td class="num score">1.0</td>
+          
+          <td class="num mono">4.5</td>
+          
+          <td class="num mono">1.5</td>
+          
+          <td class="num mono">0</td>
+          
+          <td class="num mono">0.8</td>
+          
+        </tr>
+      
+        <tr data-buscar="Luis Garcia, Rodrigo  Sub-14">
+          <td class="num pos ">17</td>
+          <td>
+            <span title="ESP">🇪🇸</span> <a href="jugador-22.html"><b>Luis Garcia, Rodrigo</b></a>
+            <div class="small muted">
+              
+              
+              Elo 1579
+               · Sub-14
+            </div>
+          </td>
+          <td class="num score">0.5</td>
+          
+          <td class="num mono">6.5</td>
+          
+          <td class="num mono">1.0</td>
+          
+          <td class="num mono">0</td>
+          
+          <td class="num mono">0.8</td>
+          
+        </tr>
+      
+        <tr data-buscar="Luis Garcia, Guillermo  Sub-12">
+          <td class="num pos ">18</td>
+          <td>
+            <span title="ESP">🇪🇸</span> <a href="jugador-27.html"><b>Luis Garcia, Guillermo</b></a>
+            <div class="small muted">
+              
+              
+              Elo 1446
+               · Sub-12
+            </div>
+          </td>
+          <td class="num score">0.0</td>
+          
+          <td class="num mono">5.0</td>
+          
+          <td class="num mono">0.0</td>
+          
+          <td class="num mono">0</td>
+          
+          <td class="num mono">0.0</td>
+          
+        </tr>
+      
+      </tbody>
+    </table>
+  </div>
+  <p class="muted small" style="margin-top:10px">Desempates: Buchholz → Puntuación progresiva → Encuentro directo → Sonneborn-Berger.</p>
+  
+</div>
+
+
+</main>
+
+
+
+<script>
+(function () {
+  var root = document.documentElement;
+  var sel = document.getElementById('color-sel');
+  var btn = document.getElementById('modo-btn');
+  function pinta() {
+    var m = root.getAttribute('data-modo') || 'claro';
+    var c = root.getAttribute('data-color') || 'verde';
+    if (sel) sel.value = c;
+    if (btn) {
+      btn.textContent = (m === 'oscuro' ? String.fromCodePoint(0x1F319) : String.fromCodePoint(0x2600, 0xFE0F));
+      btn.title = (m === 'oscuro' ? 'Cambiar a modo claro' : 'Cambiar a modo oscuro');
+    }
+  }
+  if (sel) sel.addEventListener('change', function () {
+    root.setAttribute('data-color', sel.value);
+    try { localStorage.setItem('et_color', sel.value); } catch (e) {}
+  });
+  if (btn) btn.addEventListener('click', function () {
+    var m = (root.getAttribute('data-modo') || 'claro') === 'oscuro' ? 'claro' : 'oscuro';
+    root.setAttribute('data-modo', m);
+    try { localStorage.setItem('et_modo', m); } catch (e) {}
+    pinta();
+  });
+  pinta();
+  // lupa: filtrar filas
+  function norm(s) { return (s || '').toString().normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); }
+  document.querySelectorAll('input[data-filtra]').forEach(function (inp) {
+    var tabla = document.querySelector(inp.getAttribute('data-filtra'));
+    if (!tabla) return;
+    var filas = Array.prototype.slice.call(tabla.querySelectorAll('tbody tr'));
+    filas.forEach(function (tr) { tr.setAttribute('data-busq', norm(tr.getAttribute('data-buscar') || tr.textContent)); });
+    var cont = document.getElementById(inp.getAttribute('data-contador') || '');
+    function filtrar() {
+      var toks = norm(inp.value).split(/\s+/).filter(Boolean);
+      var vis = 0;
+      filas.forEach(function (tr) {
+        var ok = toks.every(function (t) { return (tr.getAttribute('data-busq') || '').indexOf(t) >= 0; });
+        tr.style.display = ok ? '' : 'none';
+        if (ok) vis++;
+      });
+      if (cont) cont.textContent = toks.length ? (vis + ' de ' + filas.length + ' jugadores') : '';
+    }
+    inp.addEventListener('input', filtrar);
+  });
+  // columnas configurables y orden al pulsar cabecera
+  document.querySelectorAll('table[data-configurable]').forEach(function (tabla) {
+    var id = tabla.getAttribute('data-configurable');
+    var clave = 'et_cols_' + id;
+    var cfg = {};
+    try { cfg = JSON.parse(localStorage.getItem(clave) || '{}') || {}; } catch (e) { cfg = {}; }
+    function casillas() { return document.querySelectorAll('input[data-col-toggle][data-tabla="' + id + '"]'); }
+    function aplica() {
+      tabla.querySelectorAll('[data-col]').forEach(function (el) {
+        el.style.display = (cfg[el.getAttribute('data-col')] === false) ? 'none' : '';
+      });
+      casillas().forEach(function (ch) { ch.checked = (cfg[ch.getAttribute('data-col-toggle')] !== false); });
+    }
+    casillas().forEach(function (ch) {
+      ch.addEventListener('change', function () {
+        cfg[ch.getAttribute('data-col-toggle')] = ch.checked;
+        try { localStorage.setItem(clave, JSON.stringify(cfg)); } catch (e) {}
+        aplica();
+      });
+    });
+    aplica();
+    var tbody = tabla.querySelector('tbody');
+    tabla.querySelectorAll('th[data-sort-click]').forEach(function (th) {
+      var col = th.getAttribute('data-sort-click');
+      th.style.cursor = 'pointer';
+      th.addEventListener('click', function () {
+        var dir = th.getAttribute('data-dir') === 'asc' ? -1 : 1;
+        var filas = Array.prototype.slice.call(tbody.querySelectorAll('tr'));
+        filas.sort(function (a, b) {
+          var ca = a.querySelector('[data-col="' + col + '"]');
+          var cb = b.querySelector('[data-col="' + col + '"]');
+          var va = ca ? (ca.getAttribute('data-sort') || ca.textContent) : '';
+          var vb = cb ? (cb.getAttribute('data-sort') || cb.textContent) : '';
+          var na = parseFloat(String(va).replace(',', '.'));
+          var nb = parseFloat(String(vb).replace(',', '.'));
+          if (!isNaN(na) && !isNaN(nb) && String(va).trim() !== '' && String(vb).trim() !== '') return (na - nb) * dir;
+          return norm(va).localeCompare(norm(vb)) * dir;
+        });
+        filas.forEach(function (tr) { tbody.appendChild(tr); });
+      });
+    });
+  });
+})();
+</script>
+</body>
+</html>
