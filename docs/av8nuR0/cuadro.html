@@ -15,15 +15,15 @@
       } catch (e) {}
     })();
   </script>
-  <link rel="icon" type="image/png" href="icono.png?v=202612201850">
-  <link rel="stylesheet" href="estilo.css?v=202612201850">
-<meta http-equiv="refresh" content="60"></head>
-<body class="pub"><div class="flash ok" style="margin:8px 22px 0">Copia pública · actualizada el 20/12/2026 18:50. Se refresca sola cada minuto; los filtros por categoría solo funcionan en la versión en vivo.</div>
+  <link rel="icon" type="image/png" href="icono.png?v=202612201851">
+  <link rel="stylesheet" href="estilo.css?v=202612201851">
+<meta http-equiv="refresh" content="30"></head>
+<body class="pub">
 
 
 
 <header class="top">
-  <a class="brand" href="index.html"><img class="brand-logo" src="icono.png?v=202612201850" alt=""><span>ÉbanoTournament</span></a>
+  <a class="brand" href="index.html"><img class="brand-logo" src="icono.png?v=202612201851" alt=""><span>ÉbanoTournament</span></a><span class="actualizado" style="font-size:.72rem;font-weight:400;opacity:.75;margin-left:10px">Actualizado a 20/12 18:51</span>
   <nav class="topnav">
 <a href="index.html">← Blitz Reyes Magos Ébano 2027 </a>
 <a href="clasificacion.html">Clasificación</a>
@@ -141,7 +141,7 @@
           
             <td class="center mono win" title="Rival: Luis Garcia, Guillermo">B 1</td>
           
-            <td class="center mono win" title="Rival: Hernandez Hernandez, Ian">N +</td>
+            <td class="center mono win" title="Rival: Hernandez Hernandez, Ian">N 1</td>
           
           <td class="num score">2.0</td>
         </tr>
@@ -152,7 +152,7 @@
           
             <td class="center mono win" title="Rival: Dominguez Barrios, Daniel">N 1</td>
           
-            <td class="center mono win" title="Rival: Yanes Trujillo, Martina">B +</td>
+            <td class="center mono win" title="Rival: Yanes Trujillo, Martina">B 1</td>
           
           <td class="num score">2.0</td>
         </tr>
@@ -163,7 +163,7 @@
           
             <td class="center mono win" title="Rival: Durban Galnares, Fernando">B 1</td>
           
-            <td class="center mono win" title="Rival: Jordan Palmero, Marcos">N +</td>
+            <td class="center mono win" title="Rival: Jordan Palmero, Marcos">N 1</td>
           
           <td class="num score">2.0</td>
         </tr>
@@ -304,7 +304,7 @@
           <td class="num">21</td>
           <td><a href="jugador-25.html"><b>Sialer Perez, Ian</b></a></td>
           
-            <td class="center mono win" title="Rival: Perdomo Garcia, Daykel">N +</td>
+            <td class="center mono win" title="Rival: Perdomo Garcia, Daykel">N 1</td>
           
             <td class="center mono loss" title="Rival: Pereda De Pablo, Ernesto">N 0</td>
           
@@ -315,7 +315,7 @@
           <td class="num">22</td>
           <td><a href="jugador-26.html"><b>Yanes Trujillo, Martina</b></a></td>
           
-            <td class="center mono win" title="Rival: Skutta, Bernd, Dr.">B +</td>
+            <td class="center mono win" title="Rival: Skutta, Bernd, Dr.">B 1</td>
           
             <td class="center mono loss" title="Rival: Fernandez Perez, Pablo">N −</td>
           
@@ -494,7 +494,7 @@
   });
   pinta();
   // lupa: filtrar filas
-  function norm(s) { return (s || '').toString().normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(); }
+  function norm(s) { return (s || '').toString().normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); }
   document.querySelectorAll('input[data-filtra]').forEach(function (inp) {
     var tabla = document.querySelector(inp.getAttribute('data-filtra'));
     if (!tabla) return;
