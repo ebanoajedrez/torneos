@@ -15,15 +15,15 @@
       } catch (e) {}
     })();
   </script>
-  <link rel="icon" type="image/png" href="icono.png?v=202612201837">
-  <link rel="stylesheet" href="estilo.css?v=202612201837">
+  <link rel="icon" type="image/png" href="icono.png?v=202612201840">
+  <link rel="stylesheet" href="estilo.css?v=202612201840">
 <meta http-equiv="refresh" content="60"></head>
-<body class="pub"><div class="flash ok" style="margin:8px 22px 0">Copia pública · actualizada el 20/12/2026 18:37. Se refresca sola cada minuto; los filtros por categoría solo funcionan en la versión en vivo.</div>
+<body class="pub"><div class="flash ok" style="margin:8px 22px 0">Copia pública · actualizada el 20/12/2026 18:40. Se refresca sola cada minuto; los filtros por categoría solo funcionan en la versión en vivo.</div>
 
 
 
 <header class="top">
-  <a class="brand" href="index.html"><img class="brand-logo" src="icono.png?v=202612201837" alt=""><span>ÉbanoTournament</span></a>
+  <a class="brand" href="index.html"><img class="brand-logo" src="icono.png?v=202612201840" alt=""><span>ÉbanoTournament</span></a>
   <nav class="topnav">
 <a href="index.html">← Blitz Reyes Magos Ébano 2027 </a>
 <a href="proximas.html">Próxima ronda</a>
@@ -103,8 +103,15 @@
 
 <div class="card">
   
+  <div class="row" style="align-items:flex-end;gap:10px;flex-wrap:wrap;margin-bottom:8px">
+      <div class="field" style="max-width:320px;margin:0;flex:1 1 220px">
+        <label for="q-c-cont-in">🔍 Buscar jugador</label>
+        <input type="search" id="q-c-cont-in" placeholder="Apellidos o nombre" autocomplete="off" data-filtra="#tabla-clasif" data-contador="q-c-cont">
+      </div>
+      <span id="q-c-cont" class="small muted"></span>
+    </div>
   <div class="table-wrap">
-    <table class="table-big">
+    <table class="table-big" id="tabla-clasif">
       <thead>
         <tr>
           <th class="num">Pos</th><th>Jugador</th>
@@ -114,7 +121,7 @@
       </thead>
       <tbody>
       
-        <tr>
+        <tr data-buscar="Pereda De Pablo, Ernesto  Veterano +50">
           <td class="num pos first">1</td>
           <td>
             <span title="ESP">🇪🇸</span> <a href="jugador-5.html"><b>Pereda De Pablo, Ernesto</b></a>
@@ -137,7 +144,7 @@
           
         </tr>
       
-        <tr>
+        <tr data-buscar="Paz Mendez, German Christopher  ">
           <td class="num pos ">2</td>
           <td>
             <span title="ESP">🇪🇸</span> <a href="jugador-6.html"><b>Paz Mendez, German Christopher</b></a>
@@ -160,7 +167,7 @@
           
         </tr>
       
-        <tr>
+        <tr data-buscar="Mesa Rodriguez, Antonio  Sub-16">
           <td class="num pos ">3</td>
           <td>
             <span title="ESP">🇪🇸</span> <a href="jugador-7.html"><b>Mesa Rodriguez, Antonio</b></a>
@@ -183,7 +190,7 @@
           
         </tr>
       
-        <tr>
+        <tr data-buscar="Perdomo Garcia, Daykel  ">
           <td class="num pos ">4</td>
           <td>
             <span title="ESP">🇪🇸</span> <a href="jugador-8.html"><b>Perdomo Garcia, Daykel</b></a>
@@ -206,7 +213,7 @@
           
         </tr>
       
-        <tr>
+        <tr data-buscar="Skutta, Bernd, Dr.  Veterano +65">
           <td class="num pos ">5</td>
           <td>
             <span title="GER">🇩🇪</span> <a href="jugador-9.html"><b>Skutta, Bernd, Dr.</b></a>
@@ -229,7 +236,7 @@
           
         </tr>
       
-        <tr>
+        <tr data-buscar="Blazquez Murez, Jose Antonio  Veterano +50">
           <td class="num pos ">6</td>
           <td>
             <span title="ESP">🇪🇸</span> <a href="jugador-10.html"><b>Blazquez Murez, Jose Antonio</b></a>
@@ -252,7 +259,7 @@
           
         </tr>
       
-        <tr>
+        <tr data-buscar="Fernandez Perez, Pablo  ">
           <td class="num pos ">7</td>
           <td>
             <span title="ESP">🇪🇸</span> <a href="jugador-11.html"><b>Fernandez Perez, Pablo</b></a>
@@ -275,7 +282,7 @@
           
         </tr>
       
-        <tr>
+        <tr data-buscar="Iriarte Exposito, Mateo  Sub-14">
           <td class="num pos ">8</td>
           <td>
             <span title="ESP">🇪🇸</span> <a href="jugador-12.html"><b>Iriarte Exposito, Mateo</b></a>
@@ -298,7 +305,7 @@
           
         </tr>
       
-        <tr>
+        <tr data-buscar="Iriarte Callejas, Joaquin  Veterano +50">
           <td class="num pos ">9</td>
           <td>
             <span title="ESP">🇪🇸</span> <a href="jugador-13.html"><b>Iriarte Callejas, Joaquin</b></a>
@@ -321,7 +328,7 @@
           
         </tr>
       
-        <tr>
+        <tr data-buscar="Blanco Cruz, Miguel Angel  Sub-14">
           <td class="num pos ">10</td>
           <td>
             <span title="ESP">🇪🇸</span> <a href="jugador-14.html"><b>Blanco Cruz, Miguel Angel</b></a>
@@ -344,7 +351,7 @@
           
         </tr>
       
-        <tr>
+        <tr data-buscar="Perez Garcia, Gabriel  Sub-14">
           <td class="num pos ">11</td>
           <td>
             <span title="ESP">🇪🇸</span> <a href="jugador-15.html"><b>Perez Garcia, Gabriel</b></a>
@@ -367,7 +374,7 @@
           
         </tr>
       
-        <tr>
+        <tr data-buscar="Francisco Mora, Pablo  Sub-16">
           <td class="num pos ">12</td>
           <td>
             <span title="ESP">🇪🇸</span> <a href="jugador-16.html"><b>Francisco Mora, Pablo</b></a>
@@ -390,7 +397,7 @@
           
         </tr>
       
-        <tr>
+        <tr data-buscar="Valentine, Tim  Veterano +50">
           <td class="num pos ">13</td>
           <td>
             <span title="ENG">🏴󠁧󠁢󠁥󠁮󠁧󠁿</span> <a href="jugador-17.html"><b>Valentine, Tim</b></a>
@@ -413,7 +420,7 @@
           
         </tr>
       
-        <tr>
+        <tr data-buscar="Oramas Medina, Miguel  Sub-18">
           <td class="num pos ">14</td>
           <td>
             <span title="ESP">🇪🇸</span> <a href="jugador-18.html"><b>Oramas Medina, Miguel</b></a>
@@ -436,7 +443,7 @@
           
         </tr>
       
-        <tr>
+        <tr data-buscar="Nuevo Cabezas, Antonio  Veterano +65">
           <td class="num pos ">15</td>
           <td>
             <span title="ESP">🇪🇸</span> <a href="jugador-19.html"><b>Nuevo Cabezas, Antonio</b></a>
@@ -459,7 +466,7 @@
           
         </tr>
       
-        <tr>
+        <tr data-buscar="Izquierdo Lecerf, Pablo Thibault  Sub-12">
           <td class="num pos ">16</td>
           <td>
             <span title="ESP">🇪🇸</span> <a href="jugador-20.html"><b>Izquierdo Lecerf, Pablo Thibault</b></a>
@@ -482,7 +489,7 @@
           
         </tr>
       
-        <tr>
+        <tr data-buscar="Luis Jimenez, Carlos  Sub-14">
           <td class="num pos ">17</td>
           <td>
             <span title="ESP">🇪🇸</span> <a href="jugador-21.html"><b>Luis Jimenez, Carlos</b></a>
@@ -505,7 +512,7 @@
           
         </tr>
       
-        <tr>
+        <tr data-buscar="Luis Garcia, Rodrigo  Sub-14">
           <td class="num pos ">18</td>
           <td>
             <span title="ESP">🇪🇸</span> <a href="jugador-22.html"><b>Luis Garcia, Rodrigo</b></a>
@@ -528,10 +535,10 @@
           
         </tr>
       
-        <tr>
+        <tr data-buscar="Glybin, Denis  ">
           <td class="num pos ">19</td>
           <td>
-            <span title="FID"><img class="bandera" src="bandera-fide.svg?v=202612201837" alt="FIDE" title="FIDE"></span> <a href="jugador-23.html"><b>Glybin, Denis</b></a>
+            <span title="FID"><img class="bandera" src="bandera-fide.svg?v=202612201840" alt="FIDE" title="FIDE"></span> <a href="jugador-23.html"><b>Glybin, Denis</b></a>
             <div class="small muted">
               
               
@@ -551,7 +558,7 @@
           
         </tr>
       
-        <tr>
+        <tr data-buscar="Gonzalez Martin, Pablo 2013  Sub-16">
           <td class="num pos ">20</td>
           <td>
             <span title="ESP">🇪🇸</span> <a href="jugador-24.html"><b>Gonzalez Martin, Pablo 2013</b></a>
@@ -574,7 +581,7 @@
           
         </tr>
       
-        <tr>
+        <tr data-buscar="Sialer Perez, Ian  Sub-16">
           <td class="num pos ">21</td>
           <td>
             <span title="ESP">🇪🇸</span> <a href="jugador-25.html"><b>Sialer Perez, Ian</b></a>
@@ -597,7 +604,7 @@
           
         </tr>
       
-        <tr>
+        <tr data-buscar="Yanes Trujillo, Martina  Sub-14">
           <td class="num pos ">22</td>
           <td>
             <span title="ESP">🇪🇸</span> <a href="jugador-26.html"><b>Yanes Trujillo, Martina</b></a>
@@ -620,7 +627,7 @@
           
         </tr>
       
-        <tr>
+        <tr data-buscar="Luis Garcia, Guillermo  Sub-12">
           <td class="num pos ">23</td>
           <td>
             <span title="ESP">🇪🇸</span> <a href="jugador-27.html"><b>Luis Garcia, Guillermo</b></a>
@@ -643,7 +650,7 @@
           
         </tr>
       
-        <tr>
+        <tr data-buscar="Dominguez Barrios, Daniel  Sin Elo">
           <td class="num pos ">24</td>
           <td>
             <span title="ESP">🇪🇸</span> <a href="jugador-28.html"><b>Dominguez Barrios, Daniel</b></a>
@@ -666,7 +673,7 @@
           
         </tr>
       
-        <tr>
+        <tr data-buscar="Durban Galnares, Fernando  Sin Elo">
           <td class="num pos ">25</td>
           <td>
             <span title="ESP">🇪🇸</span> <a href="jugador-29.html"><b>Durban Galnares, Fernando</b></a>
@@ -689,7 +696,7 @@
           
         </tr>
       
-        <tr>
+        <tr data-buscar="Durban Tangarife, Alejandro  Sub-12 Sin Elo">
           <td class="num pos ">26</td>
           <td>
             <span title="ESP">🇪🇸</span> <a href="jugador-30.html"><b>Durban Tangarife, Alejandro</b></a>
@@ -712,7 +719,7 @@
           
         </tr>
       
-        <tr>
+        <tr data-buscar="Garcia Perez, Maby  Sin Elo">
           <td class="num pos ">27</td>
           <td>
             <span title="ESP">🇪🇸</span> <a href="jugador-31.html"><b>Garcia Perez, Maby</b></a>
@@ -735,7 +742,7 @@
           
         </tr>
       
-        <tr>
+        <tr data-buscar="Garcia Rodriguez, David  Sub-18 Sin Elo">
           <td class="num pos ">28</td>
           <td>
             <span title="ESP">🇪🇸</span> <a href="jugador-32.html"><b>Garcia Rodriguez, David</b></a>
@@ -758,7 +765,7 @@
           
         </tr>
       
-        <tr>
+        <tr data-buscar="Hernandez Hernandez, Ian  Sub-14 Sin Elo">
           <td class="num pos ">29</td>
           <td>
             <span title="ESP">🇪🇸</span> <a href="jugador-33.html"><b>Hernandez Hernandez, Ian</b></a>
@@ -781,7 +788,7 @@
           
         </tr>
       
-        <tr>
+        <tr data-buscar="Herrera Bethencourt, Yael Jesus  Sub-12 Sin Elo">
           <td class="num pos ">30</td>
           <td>
             <span title="ESP">🇪🇸</span> <a href="jugador-34.html"><b>Herrera Bethencourt, Yael Jesus</b></a>
@@ -804,7 +811,7 @@
           
         </tr>
       
-        <tr>
+        <tr data-buscar="Jordan Palmero, Marcos  Sub-16 Sin Elo">
           <td class="num pos ">31</td>
           <td>
             <span title="ESP">🇪🇸</span> <a href="jugador-35.html"><b>Jordan Palmero, Marcos</b></a>
@@ -827,7 +834,7 @@
           
         </tr>
       
-        <tr>
+        <tr data-buscar="Padilla Cairos, Naima  Sub-14 Sin Elo">
           <td class="num pos ">32</td>
           <td>
             <span title="ESP">🇪🇸</span> <a href="jugador-36.html"><b>Padilla Cairos, Naima</b></a>
@@ -850,7 +857,7 @@
           
         </tr>
       
-        <tr>
+        <tr data-buscar="Perdomo Dominguez, Nestor  Sub-10 Sin Elo">
           <td class="num pos ">33</td>
           <td>
             <span title="ESP">🇪🇸</span> <a href="jugador-37.html"><b>Perdomo Dominguez, Nestor</b></a>
@@ -873,7 +880,7 @@
           
         </tr>
       
-        <tr>
+        <tr data-buscar="Rodriguez Perez, Yoel  Sin Elo">
           <td class="num pos ">34</td>
           <td>
             <span title="ESP">🇪🇸</span> <a href="jugador-38.html"><b>Rodriguez Perez, Yoel</b></a>
